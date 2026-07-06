@@ -1,3 +1,17 @@
 spring:
   application:
     name: Backend
+
+  datasource:
+      url: jdbc:mysql://localhost:3306/product?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+      username: root
+      password: 1166
+      driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+     hibernate:
+        ddl-auto: update
+     show-sql: true
+     properties:
+      hibernate:
+          dialect: org.hibernate.dialect.MySQLDialect
